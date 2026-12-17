@@ -64,7 +64,11 @@
           <strong id="readingTime">—</strong>
           <small>预计阅读时间</small>
         </div>
+        {% if page.trial_video %}
+        <a class="rail-card rail-link" href="{{ page.trial_video | relative_url }}">第四轮双摄回放 <span>↗</span></a>
+        {% else %}
         <a class="rail-card rail-link" href="{{ '/assets/demo.mp4' | relative_url }}">观看成品视频 <span>↗</span></a>
+        {% endif %}
       </aside>
     </div>
 

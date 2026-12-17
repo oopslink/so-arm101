@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#090909">
-    <meta name="description" content="SO-ARM101、LeRobot 与 π0 机器人学习实践：知识总结和完整实验记录。">
+    <meta name="description" content="SO-ARM101、LeRobot、π₀ 和 JEPA 敲木鱼实验，含双摄回放和真机复盘。">
     <title>SO-101 Lab · 物理AI 敲赛博木鱼</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/site.css">
@@ -55,10 +55,19 @@
           <p>从知识总结到实验现场，持续记录验证与修正。</p>
         </header>
         <div class="story-grid">
+          <a class="story-card" href="06-jepa-so101-20261216.html">
+            <div class="story-image"><img src="assets/jepa-20261216/4-1452.jpg" alt="提起木槌后，侧摄和腕摄从两个角度记录槌头与木鱼的间隙"></div>
+            <div class="story-copy">
+              <span class="card-index">NEW / 2026.12.16</span>
+              <h3>拿起了木槌，JEPA 真机复现失败</h3>
+              <p>五轮真机里有两轮提起了木槌。用双摄回放核对敲击，再看两次开度同为 10.34% 的合爪为什么结果不同。</p>
+              <strong>看双摄与实验复盘 <span>→</span></strong>
+            </div>
+          </a>
           <a class="story-card" href="04-direct-control-experiment-20260917.html">
             <div class="story-image"><img src="assets/direct-control-20260917/robot-20260917-201957-686781-camera-2.jpg" alt="GPT-6 Astra直接驱动SO-101抓起敲杆的现场照片"></div>
             <div class="story-copy">
-              <span class="card-index">NEW / 2026.09.17</span>
+              <span class="card-index">04 / 2026.09.17</span>
               <h3>GPT-6 Astra 直接驱动机械臂敲木鱼</h3>
               <p>从双相机观察到 LeRobot 真机执行：复盘多轮抓取、敲击与放回，专门分析大模型的具身能力边界，并对照80条示教研究平滑移动。</p>
               <strong>阅读实验报告 <span>→</span></strong>
@@ -80,6 +89,15 @@
               <h3>实验记录</h3>
               <p>为什么机械臂一度完全不动？训练标签、后处理器与真机控制之间发生了什么？按时间还原关键判断与解决方案。</p>
               <strong>进入现场 <span>→</span></strong>
+            </div>
+          </a>
+          <a class="story-card" href="03-simulation-modeling-guide.html">
+            <div class="story-image"><img src="assets/simulation-modeling/robot-layout.png" alt="MuJoCo 中的机械臂与木鱼实验台"></div>
+            <div class="story-copy">
+              <span class="card-index">03 / SIMULATION</span>
+              <h3>从真实桌面到 MuJoCo 仿真</h3>
+              <p>按实物尺寸建立桌面、夹爪和木槌模型，复原相机视角，再用接触和抓握测试检查场景。</p>
+              <strong>阅读建模指南 <span>→</span></strong>
             </div>
           </a>
           <a class="story-card" href="05-scene-studio.html">
@@ -110,9 +128,9 @@
 
       <section class="demo-section" id="demo">
         <div class="demo-copy">
-          <span class="tag subtle">RESULT / DEMO</span>
+          <span class="tag subtle">π₀ / 2026.09</span>
           <h2>它真的敲响了木鱼</h2>
-          <p>成功并不意味着系统已经稳定。演示证明完整链路可以工作；掉棒、抓取停留不足和场景变化，仍是下一轮需要解决的问题。</p>
+          <p>这段视频记录了 9 月 π₀ 完成敲木鱼任务的过程。12 月 JEPA 真机复现的双摄回放收录在独立报告里。</p>
           <a href="02-experiment-log.html">查看完整复盘 →</a>
         </div>
         <div class="video-frame blueprint-grid">

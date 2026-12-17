@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="console" content="__TOKEN__">
+<title>SO-ARM 101 · 机械臂控制台</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/ui.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 35h26M9 35v-5a6 6 0 0 1 12 0v5M12 24 7 13a5 5 0 0 1 7-7l16 8M19 25l-5-12 12 6M29 20l-1 5 4 4m-1-9 5 2v5"/><circle cx="29" cy="17" r="3.5"/><circle cx="11" cy="10" r="1" fill="currentColor"/></svg>
+    <strong>SO-ARM <span>101</span></strong><b>机械臂控制台</b></div>
+    <div class="link" id="link"><i data-icon="wifi"></i><span id="connection">连接 Spark</span></div>
+    <div class="segments modes"><button id="live" aria-pressed="true">真机</button><button id="sim" aria-pressed="false">模拟</button></div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="video">
+    <div class="heading">
+      <h2><i data-icon="video"></i>双摄监看</h2>
+      <div class="tools">
+        <button id="record" disabled title="保存双摄并排视频、六轴状态和控制指令"><span class="recDot"></span><span id="recLabel">开始录像</span></button>
+        <button id="aim" aria-pressed="false" title="显示中心准星"><i data-icon="aim"></i>准星</button>
+        <button id="swap" title="交换双摄位置"><i data-icon="swap"></i>交换视角</button>
+      </div>
+    </div>
+    <div id="feeds"></div>
+    <div id="recResult" hidden><span id="recText" role="status"></span><button id="recFolder" hidden>在 Finder 中显示 ↗</button></div>
+    <div class="readout mono"><span id="resolution">640 × 480</span><span id="fps">— FPS</span><span id="latency">帧龄 — ms</span><span id="sync">双摄间隔 — ms</span><time id="time">--:--:--</time></div>
+  </section>
+  <section id="control">
+    <div class="heading">
+      <h2><i data-icon="sliders"></i>关节控制</h2><span class="keyhint">按住组合键联动</span>
+      <div class="step"><span>步长</span><div class="segments" id="steps">
+        <button>0.25°</button><button aria-pressed="true">0.5°</button><button>1°</button>
+      </div></div>
+      <button id="enable" disabled>启用点动</button>
+    <button id="stop" title="结束本控制台的点动并请求释放扭矩"><i data-icon="stop"></i>停止点动 <kbd>Esc</kbd></button>
+    </div>
+    <div id="joints"></div>
+    <div class="vector">
+      <label for="vector">相对位移</label>
+      <input id="vector" spellcheck="false" autocomplete="off" aria-describedby="preview" enterkeyhint="go" aria-keyshortcuts="Enter" title="输入六维数组后按回车执行" placeholder="[5, -3, 0, 2, 0, 10]">
+      <label class="duration"><input id="seconds" aria-label="执行秒数" type="number" step="any" value="2"> 秒</label>
+      <button id="runVector" disabled>执行数组</button>
+      <span id="preview">J1–J5 为角度（°），J6 为开度变化（百分点）。0 保持原目标。</span>
+    </div>
+    <div id="status" role="status"></div>
+  </section>
+</main>
+</body>
+</html>

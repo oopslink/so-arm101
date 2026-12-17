@@ -1,8 +1,10 @@
 # 从遥操作到视觉语言动作模型：SO-ARM101 木鱼实验
 
-本项目记录：使用 SO-ARM101、双摄像头、LeRobot 和 π₀（π0）完成“寻找木鱼 → 拿敲棒 → 敲三下 → 放回 → 回位”的完整实验。
+本项目用 SO-ARM101、双摄像头和 LeRobot 记录同一项任务的多次实验。机械臂需要找到木槌、拿起、敲三下、放回并归位。
 
-[▶ 观看成品演示视频](docs/assets/demo.mp4)
+**2026-12-16 · JEPA 真机复现失败。** 五轮 Platonic INTACT 调试中，两轮提起木槌。没有一轮确认完成三次敲击、放回和归位。
+
+[双摄实验报告](https://oopslink.github.io/so-arm101/06-jepa-so101-20261216.html) · [报告原文](docs/06-jepa-so101-20261216.md) · [训练适配与实验数据](experiments/jepa-20261216/) · [9 月 π₀ 成品演示](docs/assets/demo.mp4)
 
 ## 技术文档
 
