@@ -2,6 +2,18 @@
 
 本项目用 SO-ARM101、双摄像头和 LeRobot 记录同一项任务的多次实验。机械臂需要找到木槌、拿起、敲三下、放回并归位。
 
+## 2026-12-18 · 同一张桌子上的三种控制方式
+
+**[XLaC 专栏 · 让机械臂敲木鱼，我第一次看清了 Astra 6.3 的空间能力](https://oopslink.github.io/so-arm101/10-xlac-astra.html)**
+
+| 实验日志 | 现场结果 |
+| --- | --- |
+| [JEPA](https://oopslink.github.io/so-arm101/07-jepa-log.html) | 8 次执行调试、5 轮 INTACT 试验。2 轮从板上提起木槌，完整三击任务未通过。 |
+| [Skydive](https://oopslink.github.io/so-arm101/08-skydive-log.html) | 14 组请求，现场未完成。保留逐次提示和可核实的双摄画面、抓点偏差与中断记录。 |
+| [Codex 与 Astra 6.3](https://oopslink.github.io/so-arm101/09-codex-log.html) | 两轮可见抓起、下敲、回提和放回。回程中板位均有变化，第二轮保持摆位的要求未达成。 |
+
+[专栏原稿](docs/10-xlac-astra.md) · [关键帧与公开数据表](docs/assets/muyu-20261218/) · [JEPA 原文](docs/07-jepa-log.md) · [Skydive 原文](docs/08-skydive-log.md) · [Codex 原文](docs/09-codex-log.md)
+
 **2026-12-16 · JEPA 真机复现失败。** 五轮 Platonic INTACT 调试中，两轮提起木槌。没有一轮确认完成三次敲击、放回和归位。
 
 [双摄实验报告](https://oopslink.github.io/so-arm101/06-jepa-so101-20261216.html) · [报告原文](docs/06-jepa-so101-20261216.md) · [训练适配与实验数据](experiments/jepa-20261216/) · [9 月 π₀ 成品演示](docs/assets/demo.mp4)
