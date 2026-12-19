@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#090909">
-    <meta name="description" content="SO-ARM101、LeRobot、π₀ 和 JEPA 敲木鱼实验，含双摄回放和真机复盘。">
+    <meta name="description" content="SO-ARM101 敲木鱼实验。对照 JEPA、Skydive 和 Codex 搭配 Astra 6.3 的逐轮提示、双摄画面和真机结果。">
     <title>SO-101 Lab · 物理AI 敲赛博木鱼</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/site.css">
@@ -37,8 +37,8 @@
             <h1>物理AI<br>敲赛博木鱼</h1>
             <p class="hero-lead">从人类示范到视觉语言动作模型，再到真实机械臂执行。这里既有初学者需要的知识地图，也保留了失败、诊断与修复的完整实验现场。</p>
             <div class="hero-actions">
-              <a class="button primary" href="01-beginner-guide.html">阅读知识总结 →</a>
-              <a class="button secondary" href="02-experiment-log.html">查看实验记录</a>
+              <a class="button primary" href="10-xlac-astra.html">读 XLaC 最新专栏</a>
+              <a class="button secondary" href="#explore">查看实验记录</a>
             </div>
             <div class="hero-stats" aria-label="项目数据概览">
               <span><b>80</b> EPISODES</span>
@@ -55,10 +55,46 @@
           <p>从知识总结到实验现场，持续记录验证与修正。</p>
         </header>
         <div class="story-grid">
+          <a class="story-card trial-story" href="10-xlac-astra.html">
+            <div class="story-image"><img src="assets/muyu-20261218/cover.jpg" alt="白色槌头对准木鱼顶部" loading="lazy"></div>
+            <div class="story-copy">
+              <span class="card-index">XLaC / 2026.12.18</span>
+              <h3>让机械臂敲木鱼，我第一次看清了 Astra 6.3 的空间能力</h3>
+              <p>一次断线，32 秒后重新夹紧。同一张桌子上的三种控制方式，差别体现在哪一步？</p>
+              <strong>阅读专栏 <span>→</span></strong>
+            </div>
+          </a>
+          <a class="story-card trial-story" href="09-codex-log.html">
+            <div class="story-image"><img src="assets/muyu-20261218/a-release.jpg" alt="铝板偏转后，白色槌头落回板面" loading="lazy"></div>
+            <div class="story-copy">
+              <span class="card-index">09 / CODEX</span>
+              <h3>Codex 抓起、下敲、放回的两轮实拍</h3>
+              <p>从试提到重抓，对照腕部、侧视和孪生。为什么两轮结束时铝板都转了方向？</p>
+              <strong>查看两轮时间线 <span>→</span></strong>
+            </div>
+          </a>
+          <a class="story-card trial-story" href="08-skydive-log.html">
+            <div class="story-image"><img src="assets/muyu-20261218/s075809-242.jpg" alt="左右两路画面里的夹爪与槌柄末端" loading="lazy"></div>
+            <div class="story-copy">
+              <span class="card-index">08 / SKYDIVE</span>
+              <h3>Skydive 的 14 组敲木鱼请求</h3>
+              <p>从三击改到单击。按时间看提示词、双摄截图和运动指令，复盘三次合爪。</p>
+              <strong>查看提示与抓点 <span>→</span></strong>
+            </div>
+          </a>
+          <a class="story-card trial-story" href="07-jepa-log.html">
+            <div class="story-image"><img src="assets/muyu-20261218/j10.jpg" alt="JEPA 第 2 轮中夹爪握住槌柄" loading="lazy"></div>
+            <div class="story-copy">
+              <span class="card-index">07 / JEPA</span>
+              <h3>从只动夹爪到两次提起木槌</h3>
+              <p>V7、V8 与 Platonic INTACT。逐轮对照调试条件、模型输出和停止原因。</p>
+              <strong>查看真机日志 <span>→</span></strong>
+            </div>
+          </a>
           <a class="story-card" href="06-jepa-so101-20261216.html">
             <div class="story-image"><img src="assets/jepa-20261216/4-1452.jpg" alt="提起木槌后，侧摄和腕摄从两个角度记录槌头与木鱼的间隙"></div>
             <div class="story-copy">
-              <span class="card-index">NEW / 2026.12.16</span>
+              <span class="card-index">06 / 2026.12.16</span>
               <h3>拿起了木槌，JEPA 真机复现失败</h3>
               <p>五轮真机里有两轮提起了木槌。用双摄回放核对敲击，再看两次开度同为 10.34% 的合爪为什么结果不同。</p>
               <strong>看双摄与实验复盘 <span>→</span></strong>
